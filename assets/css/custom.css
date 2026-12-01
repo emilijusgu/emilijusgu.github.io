@@ -384,3 +384,43 @@ button:active, .btn:active, .contact .contact-copy-form button[type=submit]:acti
 @media (prefers-reduced-motion: reduce) {
   #services, .profile-frame::before, .profile-frame::after { animation: none; }
 }
+
+.survey-form {
+  margin-top: 32px;
+  padding: clamp(20px, 4vw, 40px);
+  border: 1px solid var(--ld9-border);
+  border-radius: 20px;
+  background: var(--surface-color);
+}
+.survey-form h2 { margin-bottom: 22px; font-size: 1.65rem; }
+.survey-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.field-adresas { grid-column: 1 / -1; }
+.survey-field { display: flex; flex-direction: column; gap: 5px; }
+.survey-field label { color: var(--heading-color); }
+.survey-field input {
+  width: 100%;
+  min-width: 0;
+  padding: 9px 12px;
+  color: var(--heading-color);
+  background: #0c192b;
+  border: 1px solid #637990;
+  border-radius: 9px;
+}
+.survey-field input:focus { outline: 2px solid var(--accent-color); }
+.survey-field input[aria-invalid="true"] { border-color: #ff9a99; }
+.survey-field small { color: #ffb6b5; }
+.survey-field small:empty { display: none; }
+.phone-input { display: flex; align-items: center; gap: 9px; }
+.survey-form fieldset { margin: 28px 0; }
+.survey-form legend { float: none; font-size: 1.22rem; color: var(--heading-color); font-weight: 700; }
+.survey-grid.ratings { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ratings label { flex: 1; }
+.survey-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.survey-actions button[type="reset"] { background: transparent; color: var(--default-color); box-shadow: none; }
+.survey-actions button:disabled { opacity: .48; cursor: not-allowed; transform: none; box-shadow: none; }
+#survey-result:not(:empty) { margin-top: 25px; padding-top: 20px; border-top: 1px solid var(--ld9-border); }
+#survey-result p { margin: 0; overflow-wrap: anywhere; }
+#survey-result strong { display: block; margin-top: 12px; color: var(--accent-color); overflow-wrap: anywhere; }
+@media (max-width: 767px) {
+  .survey-grid, .survey-grid.ratings { grid-template-columns: 1fr; }
+}

@@ -101,6 +101,61 @@
 </div>
 </div>
 </div>
+<form class="survey-form" id="contact-form" novalidate>
+  <h2>Kontaktų forma</h2>
+  <div class="survey-grid">
+      <div class="survey-field field-vardas">
+        <label for="vardas">Vardas</label>
+        <input id="vardas" name="vardas" type="text" autocomplete="given-name" aria-describedby="vardas-error" required>
+        <small id="vardas-error" aria-live="polite"></small>
+      </div>
+      <div class="survey-field field-pavarde">
+        <label for="pavarde">Pavardė</label>
+        <input id="pavarde" name="pavarde" type="text" autocomplete="family-name" aria-describedby="pavarde-error" required>
+        <small id="pavarde-error" aria-live="polite"></small>
+      </div>
+      <div class="survey-field field-pastas">
+        <label for="pastas">El. paštas</label>
+        <input id="pastas" name="pastas" type="email" autocomplete="email" aria-describedby="pastas-error" required>
+        <small id="pastas-error" aria-live="polite"></small>
+      </div>
+      <div class="survey-field field-telefonas">
+        <label for="telefonas">Telefono numeris</label>
+        <div class="phone-input"><span>+370</span><input id="telefonas" name="telefonas" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="6xx xxxxx" aria-describedby="telefonas-error" required></div>
+        <small id="telefonas-error" aria-live="polite"></small>
+      </div>
+      <div class="survey-field field-adresas">
+        <label for="adresas">Adresas</label>
+        <input id="adresas" name="adresas" type="text" autocomplete="street-address" aria-describedby="adresas-error" required>
+        <small id="adresas-error" aria-live="polite"></small>
+      </div>
+  </div>
+  <fieldset>
+    <legend>Svetainės vertinimas nuo 1 iki 10</legend>
+    <div class="survey-grid ratings">
+      <div class="survey-field field-aiskumas">
+        <label for="aiskumas">Kaip vertini svetainės turinio aiškumą?</label>
+        <input id="aiskumas" name="aiskumas" type="number" min="1" max="10" step="1" aria-describedby="aiskumas-error" required>
+        <small id="aiskumas-error" aria-live="polite"></small>
+      </div>
+      <div class="survey-field field-navigacija">
+        <label for="navigacija">Kaip vertini navigacijos patogumą?</label>
+        <input id="navigacija" name="navigacija" type="number" min="1" max="10" step="1" aria-describedby="navigacija-error" required>
+        <small id="navigacija-error" aria-live="polite"></small>
+      </div>
+      <div class="survey-field field-dizainas">
+        <label for="dizainas">Kaip vertini svetainės dizainą?</label>
+        <input id="dizainas" name="dizainas" type="number" min="1" max="10" step="1" aria-describedby="dizainas-error" required>
+        <small id="dizainas-error" aria-live="polite"></small>
+      </div>
+    </div>
+  </fieldset>
+  <div class="survey-actions">
+    <button type="submit" disabled>Siųsti</button>
+    <button type="reset">Išvalyti</button>
+  </div>
+  <div id="survey-result" aria-live="polite"></div>
+</form>
 </div>
 </section>
 </main>
@@ -136,5 +191,6 @@
 <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
 <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/custom.js"></script>
 </body>
 </html>
